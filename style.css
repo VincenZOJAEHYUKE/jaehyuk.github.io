@@ -1,0 +1,15 @@
+body { font-family: 'Pretendard', 'Malgun Gothic', sans-serif; font-size: 18px; line-height: 1.7; color: #1F2937; margin: 0; background: #FFFFFF; }
+.site-header { background: #1E5BB0; color: #FFFFFF; padding: 16px 24px; }
+.site-header h1 { margin: 0; font-size: 26px; }
+.site-header nav a { color: #FFFFFF; }
+main { max-width: 640px; margin: 0 auto; padding: 24px; }
+h2 { color: #1E5BB0; font-size: 26px; }
+label { font-weight: 600; }
+input[type="text"], input[type="email"] { width: 100%; box-sizing: border-box; padding: 12px; font-size: 18px; border: 1px solid #C9D6E8; border-radius: 6px; }
+.consent { display: flex; gap: 8px; align-items: flex-start; }
+.consent label { font-weight: 400; }
+button, .button-link { display: inline-block; background: #1E5BB0; color: #FFFFFF; border: none; border-radius: 6px; padding: 12px 24px; font-size: 18px; text-decoration: none; cursor: pointer; }
+button:disabled { background: #6B7280; cursor: default; }
+.msg { min-height: 1.7em; color: #B91C1C; font-weight: 600; }
+.notice, footer { color: #4B5563; font-size: 16px; }
+footer { text-align: center; padding: 24px; }

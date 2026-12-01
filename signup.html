@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>회원가입 | 내 홈페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>내 홈페이지</h1>
+    <nav><a href="index.html">홈</a> · <a href="signup.html">회원가입</a></nav>
+  </header>
+  <main>
+    <section>
+      <h2>회원가입</h2>
+      <form id="signup-form" novalidate>
+        <p>
+          <label for="userid">아이디 (영문 소문자와 숫자 4~12자)</label><br>
+          <input type="text" id="userid" maxlength="12" autocomplete="username">
+        </p>
+        <p>
+          <label for="name">이름</label><br>
+          <input type="text" id="name" maxlength="20" autocomplete="name">
+        </p>
+        <p>
+          <label for="email">이메일</label><br>
+          <input type="email" id="email" maxlength="100" autocomplete="email">
+        </p>
+        <p class="consent">
+          <input type="checkbox" id="consent">
+          <label for="consent">개인정보 수집·이용에 동의합니다. (수집 항목: 아이디, 이름, 이메일 / 보관 기간: 회원 탈퇴 시까지)</label>
+        </p>
+        <p>
+          <button type="submit" id="submit-btn">가입하기</button>
+        </p>
+        <p id="save-msg" class="msg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="notice">비밀번호는 이 예제에서 수집하지 않습니다. 실습에는 가상의 정보만 입력하세요.</p>
+    </section>
+  </main>
+  <!-- 순서: jQuery → 가입 처리 -->
+  <script src="jquery.min.js"></script>
+  <script src="signup.js"></script>
+</body>
+</html>

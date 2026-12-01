@@ -1,0 +1,3 @@
+userid,name,email,createdAt,consent
+example01,홍길동,example01@example.com,2026-11-24 09:00:00,Y
+example02,김하늘,example02@example.com,2026-11-24 09:05:00,Y
